@@ -9,17 +9,3 @@
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="">
 </p>
-
-<p align="center">
-  <b>this is not a portfolio.<br>it&#8217;s a windowsill.</b>
-</p>
-
-<p align="center">
-  a small place for soft ideas, half-finished projects<br>
-  and things i find beautiful.<br>
-  i&#8217;m here quietly, mostly after midnight.
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" width="52%" alt="made with love and too much coffee">
-</p>
