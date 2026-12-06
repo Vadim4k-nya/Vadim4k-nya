@@ -1,34 +1,36 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=SYSTEM_OVERRIDE+%2F%2F+ROOT_ACCESS;BUILDING+THE+FUTURE+IN+SILENCE;100%25+CODE+%7C+0%25+EXCUSES" alt="Typing SVG" />
-</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vadim4k-nya&label=VIEWS&color=00ff41&style=for-the-badge" alt="views" />
-  <img src="https://img.shields.io/badge/STATUS-GRINDING-00ff41?style=for-the-badge&logo=linux&logoColor=black" alt="status" />
-  <img src="https://img.shields.io/badge/SLEEP-404_NOT_FOUND-ff0055?style=for-the-badge" alt="sleep" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00DBDE&height=160&section=header&text=student%20mode%20%7C%20on&fontSize=34&fontColor=ffffff&animation=twinkling" width="100%"/>
 
----
+<br>
 
-### `> sys.info --stats`
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=E100FF&center=true&vCenter=true&repeat=true&width=620&lines=just+a+student+doing+code+things;coffee+in%2C+bugs+out+(sometimes);learning+fast%2C+vibing+harder" alt="Typing SVG" />
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vadim4k-nya&show_icons=true&theme=radical&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&border_color=30363d"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vadim4k-nya&layout=compact&langs_count=6&theme=radical&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&border_color=30363d"/>
-</div>
+<br>
 
----
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3h0ZnZ0a3R5b3h0b3h0b3h0b3h0b3h0b3h0b3h0b3h0/3o7abB06u9bNzA8luU/giphy.gif" width="280" style="border-radius: 12px;" alt="vibe gif"/>
 
-### `> stack.dump --active`
+<br><br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,rust,py,go,ts,docker,linux,git,postgres,redis&theme=dark" />
-</p>
+### 🛠️ что сейчас крутится в голове / коде
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-### `> neural.activity --graph`
+<br>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vadim4k-nya&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="95%" />
+### 📊 скромный флекс статой
+
+<img src="https://github-readme-stats.vercel.app/api?username=Vadim4k-nya&show_icons=true&theme=tokyonight&hide_border=true" height="155" alt="stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vadim4k-nya&theme=tokyonight&hide_border=true" height="155" alt="streak"/>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F00FF,50:E100FF,100:00DBDE&height=4" width="100%"/>
+
+<sub>студент • в процессе прокачки • без лишнего пафоса</sub>
+
 </div>
