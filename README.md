@@ -9,3 +9,7 @@
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="">
 </p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="50%" alt="">
+</p>
