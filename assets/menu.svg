@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="560" viewBox="0 0 760 560" role="img" aria-label="A cream paper cafe menu card titled Little Menu, with matcha latte, strawberry milk, rainy playlists and 2 a.m. thoughts.">
+  <defs>
+    <filter id="paperShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#8a5b63" flood-opacity="0.14"/>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <path id="heart" d="M0 4.6 C-7 -1.6 -12 3.4 0 13 C12 3.4 7 -1.6 0 4.6 Z"/>
+
+    <g id="blossom">
+      <g fill="#f7c2d2">
+        <ellipse cx="0" cy="-6" rx="4.4" ry="6.6"/>
+        <ellipse cx="0" cy="-6" rx="4.4" ry="6.6" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-6" rx="4.4" ry="6.6" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-6" rx="4.4" ry="6.6" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-6" rx="4.4" ry="6.6" transform="rotate(288)"/>
+      </g>
+      <circle r="2.4" fill="#e8bd72"/>
+    </g>
+
+    <style>
+      .steam { animation: steam 6s ease-out infinite; }
+      .sway { animation: sway 8s ease-in-out infinite; transform-origin: 674px 104px; }
+      @keyframes steam {
+        0%   { transform: translate(0px, 0px); opacity: 0; }
+        25%  { opacity: .45; }
+        100% { transform: translate(6px, -36px); opacity: 0; }
+      }
+      @keyframes sway { 0%,100% { transform: rotate(-1.4deg) } 50% { transform: rotate(1.4deg) } }
+    </style>
+  </defs>
+
+  <!-- paper -->
+  <rect x="22" y="20" width="716" height="520" rx="26" fill="#fff8f1" stroke="#eccfd0" stroke-width="1.5" filter="url(#paperShadow)"/>
+  <rect x="40" y="38" width="680" height="484" rx="18" fill="none" stroke="#f0dcd8" stroke-width="1"/>
+
+  <!-- washi tape -->
+  <g opacity=".5">
+    <rect x="298" y="26" width="164" height="24" rx="3" fill="#f6c3d3" transform="rotate(-2 380 38)"/>
+    <path d="M310 27 H450" stroke="#fff8f1" stroke-width="1" opacity=".4" transform="rotate(-2 380 38)"/>
+  </g>
+
+  <!-- header -->
+  <g font-family="'Trebuchet MS', 'Segoe UI', sans-serif" fill="#c9768f">
+    <text x="72" y="78" font-size="11" letter-spacing="4.5">NO. 07</text>
+    <text x="688" y="78" font-size="11" letter-spacing="4.5" text-anchor="end">SINCE 2 A.M.</text>
+  </g>
+
+  <text x="380" y="142" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="54" fill="#5b4148">little menu</text>
+  <text x="380" y="172" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13" letter-spacing="3.4" fill="#c9768f">FOR SLOW DAYS AND SOFT NIGHTS</text>
+
+  <g stroke="#e8c9c8" stroke-width="1" fill="none">
+    <path d="M120 194 H640"/>
+    <path d="M156 200 H604" opacity=".65"/>
+  </g>
+
+  <!-- cafe cup doodle -->
+  <g class="sway">
+    <g fill="none" stroke="#c9768f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M648 104 h50 v28 a25 25 0 0 1 -50 0 z" fill="#fff1ea"/>
+      <path d="M698 110 c17 0 17 22 0 22"/>
+      <path d="M644 162 h60"/>
+    </g>
+    <g fill="#e8bd72" opacity=".5">
+      <circle cx="654" cy="96" r="5" class="steam"/>
+      <circle cx="674" cy="96" r="4" class="steam" style="animation-delay:-2.6s"/>
+    </g>
+  </g>
+
+  <!-- coffee ring -->
+  <g transform="translate(646 486)" fill="none" stroke="#d8b39d" opacity=".26">
+    <circle r="40" stroke-width="5"/>
+    <circle r="46" stroke-width="1.4"/>
+    <path d="M-32 -16 a40 40 0 0 1 18 -17" stroke-width="2" opacity=".7"/>
+  </g>
+
+  <!-- pressed blossom -->
+  <g transform="translate(74 512) scale(1.35)" opacity=".8"><use xlink:href="#blossom"/></g>
+  <g transform="translate(98 528) scale(.8)" opacity=".55"><use xlink:href="#blossom"/></g>
+
+  <!-- items -->
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <g>
+      <text x="92" y="248" font-size="30" fill="#5b4148">matcha latte</text>
+      <text x="92" y="270" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13.5" fill="#a98383">oat milk, no sugar, extra slow</text>
+      <path d="M340 238 H540" stroke="#e7c8c8" stroke-width="2" stroke-dasharray="1 8" stroke-linecap="round"/>
+      <g fill="#f0aac0">
+        <use xlink:href="#heart" x="556" y="238"/>
+        <use xlink:href="#heart" x="578" y="238"/>
+        <use xlink:href="#heart" x="600" y="238"/>
+      </g>
+    </g>
+
+    <g>
+      <text x="92" y="324" font-size="30" fill="#5b4148">strawberry milk</text>
+      <text x="92" y="346" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13.5" fill="#a98383">pink straw, obviously</text>
+      <path d="M396 314 H540" stroke="#e7c8c8" stroke-width="2" stroke-dasharray="1 8" stroke-linecap="round"/>
+      <g fill="#f0aac0">
+        <use xlink:href="#heart" x="556" y="314"/>
+        <use xlink:href="#heart" x="578" y="314"/>
+      </g>
+    </g>
+
+    <g>
+      <text x="92" y="400" font-size="30" fill="#5b4148">rainy playlists</text>
+      <text x="92" y="422" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13.5" fill="#a98383">volume 03, on repeat</text>
+      <path d="M362 390 H540" stroke="#e7c8c8" stroke-width="2" stroke-dasharray="1 8" stroke-linecap="round"/>
+      <g fill="#f0aac0">
+        <use xlink:href="#heart" x="534" y="390"/>
+        <use xlink:href="#heart" x="556" y="390"/>
+        <use xlink:href="#heart" x="578" y="390"/>
+        <use xlink:href="#heart" x="600" y="390"/>
+      </g>
+    </g>
+
+    <g>
+      <text x="92" y="476" font-size="30" fill="#5b4148">2 a.m. thoughts</text>
+      <text x="92" y="498" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13.5" fill="#a98383">served warm, overthinking</text>
+      <path d="M382 466 H540" stroke="#e7c8c8" stroke-width="2" stroke-dasharray="1 8" stroke-linecap="round"/>
+      <g fill="#f0aac0">
+        <use xlink:href="#heart" x="556" y="466"/>
+      </g>
+    </g>
+  </g>
+
+  <text x="380" y="530" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="10.5" letter-spacing="3.2" fill="#c9a3a3">SERVED WITH LOVE, NEVER DECAF</text>
+</svg>
