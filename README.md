@@ -21,20 +21,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/menu.svg" width="68%" alt="little menu: matcha latte, strawberry milk, rainy playlists and 2 a.m. thoughts">
-</p>
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="">
-</p>
-
-<p align="center">
-  <a href="https://pinterest.com/">pinterest</a> &nbsp;·&nbsp;
-  <a href="https://open.spotify.com/">spotify</a> &nbsp;·&nbsp;
-  <a href="https://letterboxd.com/">letterboxd</a> &nbsp;·&nbsp;
-  <a href="mailto:hello@example.com">email</a>
-</p>
-
-<p align="center">
   <img src="assets/footer.svg" width="52%" alt="made with love and too much coffee">
 </p>
