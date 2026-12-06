@@ -25,14 +25,6 @@
 </p>
 
 <p align="center">
-  <sub>
-    reading &nbsp;·&nbsp; a book i keep forgetting to finish<br>
-    listening &nbsp;·&nbsp; rain and the same three songs<br>
-    learning &nbsp;·&nbsp; to be a little gentler with myself
-  </sub>
-</p>
-
-<p align="center">
   <img src="assets/divider.svg" width="100%" alt="">
 </p>
 
