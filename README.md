@@ -1,39 +1,83 @@
-<h1 align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2x0Z3B6bm9uZ2Z6b2h6Z2Z6b2h6Z2Z6b2h6Z2Z6b2h6Z2Z6/JIX9t2j0ZTN9S/giphy.gif" width="38" />
-  привет, я тут учусь кодить
-</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=120&section=header" width="100%" />
-</p>
+```text
+  ██╗  ██╗██╗   ██╗██████╗ ███████╗██████╗     ███╗   ███╗ ██████╗ ██████╗ ███████╗
+  ██║  ██║╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗    ████╗ ████║██╔═══██╗██╔══██╗██╔════╝
+  ███████║ ╚████╔╝ ██████╔╝█████╗  ██████╔╝    ██╔████╔██║██║   ██║██║  ██║█████╗  
+  ██╔══██║  ╚██╔╝  ██╔═══╝ ██╔══╝  ██╔══██╗    ██║╚██╔╝██║██║   ██║██║  ██║██╔══╝  
+  ██║  ██║   ██║   ██║     ███████╗██║  ██║    ██║ ╚═╝ ██║╚██████╔╝██████╔╝███████╗
+  ╚═╝  ╚═╝   ╚═╝   ╚═╝     ╚══════╝╚═╝  ╚═╝    ╚═╝     ╚═╝ ╚═════╝ ╚═════╝ ╚══════╝
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW96b2h6Z2Z6b2h6Z2Z6b2h6Z2Z6b2h6Z2Z6b2h6Z2Z6/3o7abB06u9bNzA8lu8/giphy.gif" width="260" alt="chill vibe" />
-</p>
+✧･ﾟ: ✧･ﾟ: („• ᴗ •„) +:･ﾟ✧:･ﾟ✧
+kawaii student arc // late-night compiler energy // zero chill, maximum vibe
+[ STATUS: ONLINE ]   •   [ MODE: STUDYING / CODING ]   •   [ CAFFEINE: CRITICAL ]
+      ／l、
+    （ﾟ､ ｡ ７   < 02:47 AM... why does this build still pass with 400 warnings?!
+      |  、˜ヽ
+      じしf_, )ノ
 
-<p align="center">
-  <img src="https://img.shields.io/badge/status-студентишка_в_потоке-8b5cf6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/vibe-максимальный_чилл-ec4899?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/coffee-в_крови-f59e0b?style=for-the-badge" />
-</p>
+</div>
+  ╔══════════════════════════════════════════════════════════════════════════════╗
+  ║  ✦  N E O - S T U D E N T   S Y S T E M   P R O F I L E  [ v 2 0 2 6 ]  ✦  ║
+  ╠══════════════════════════════════════════════════════════════════════════════╣
+  ║                                                                              ║
+  ║     (\__/)     "Не баг, а фича из третьего измерения..."                    ║
+  ║     ( • •)                                                                   ║
+  ║     / >🍵     [ Tea / Coffee / Energy drink — always within reach ]          ║
+  ║                                                                              ║
+  ║     • Уровень пары: 3/4, мозг уже на титрах                                  ║
+  ║     • Открытых вкладок: слишком много, закрывать страшно                     ║
+  ║     • Компилятор: либо лучший друг, либо личный враг                         ║
+  ║     • Вайб: мягкий плед, неон, механическая клава и чистый флекс           ║
+  ║                                                                              ║
+  ╚══════════════════════════════════════════════════════════════════════════════╝
 
----
+<div align="center">
+˚₊· ͟͟͞͞➳❥  A E S T H E T I C   S T A T E   O F   M I N D  ❥➳͟͟͞͞  ·₊˚
+        /\___/\       .-""""-.       /\___/\       .-""""-.       /\___/\
+       (  o.o  )     /  ~  ~  \     (  ^‿^  )     /  *  *  \     (  ¬‿¬  )
+        >  ^  <     |   KAWAII   |     >  ω  <     |   FLEX     |     >  ^  <
+       /       \     \  ~  ~  /     /       \     \  *  *  /     /       \
+      (  (   )  )     '-....-'     (  (   )  )     '-....-'     (  (   )  )
+       \_______/                    \_______/                    \_______/
+        [ CUTE ]                     [ VIBE ]                     [ ARC  ]
 
-### 🛠️ Что сейчас крутится в голове и в терминале
+</div>
+  ================================================================================
+   >>  L A T E   N I G H T   S T U D E N T   M A N I F E S T O  <<
+  ================================================================================
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,vscode,linux,python,js,html,css&perline=7" />
-</p>
+     (｡♥‿♥｡)  Сделал одну строчку — пошел пить чай.
+     ( •_•)>⌐■-■ Надел очки — понял, что забыл точку с запятой.
+     (╯°□°）╯︵ ┻━┻ Переписал всё с нуля за пять минут до дедлайна.
+     (づ｡◕‿‿◕｡)づ И снова красиво, вайбово и на чистом стиле.
 
----
+  --------------------------------------------------------------------------------
+   [ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░ ]  80% СТИЛЬ
+   [ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ] 100% ВАЙБ
+   [ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░ ]  65% СОН (и то не факт)
+   [ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ] 999% КАВАЙНАЯ ЭНЕРГИЯ
+  ================================================================================
 
-### 📊 Немного циферок для красоты
+<div align="center">
+        .  *  .       .  *  .       .  *  .       .  *  .       .  *  .
+     *    .    *   *    .    *   *    .    *   *    .    *   *    .    *
+        .  *  .       .  *  .       .  *  .       .  *  .       .  *  .
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vadim4k-nya&show_icons=true&theme=tokyonight&hide_border=true" height="155" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vadim4k-nya&theme=tokyonight&hide_border=true" height="155" />
-</p>
+                  .-"```"-.
+                 /  _   _  \        *  ✧  ･ﾟ: *✧･ﾟ:*  ✧  *
+                |  (o) (o)  |      "Студентик с большим вайбом
+                 \   ___   /        и еще более большим ASCII"
+                  '-.....-'
+                    |   |
+                   /     \
+                  /   *   \
+                 /_________\
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2Z6b2h6Z2Z6b2h6Z2Z6b2h6Z2Z6b2h6Z2Z6b2h6Z2Z6/MDJ9IbxxvDUQM/giphy.gif" width="140" />
-</p>
+        .  *  .       .  *  .       .  *  .       .  *  .       .  *  .
+     *    .    *   *    .    *   *    .    *   *    .    *   *    .    *
+        .  *  .       .  *  .       .  *  .       .  *  .       .  *  .
+
+★~(◡‿◡✿)   END OF TRANSMISSION // STAY CUTE, STAY FLEXING   (✿◡‿◡)~★
+</div>
+
